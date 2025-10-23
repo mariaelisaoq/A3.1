@@ -4,6 +4,6 @@ En esta actividad se trabajó con una base de datos que consiste de 83 muestras 
 
 Este proyecto incluye los siguientes documentos:
 
-- [Reporte en formato ipynb](A1.3.ipynb)
-- [Reporte en formato html](A1.3.html)
-- [Base de datos](A1.3.csv)
+- [Reporte en formato ipynb](A3.1.ipynb)
+- [Reporte en formato html](A3.1.html)
+- [Base de datos](A3.1.csv)
